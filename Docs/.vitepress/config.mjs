@@ -3,6 +3,7 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   srcDir: "md",
+  base: "/DockerAPI/",
   
   title: "DockerAPI",
   description: "Interact with the docker registry through go using DockerAPI",
